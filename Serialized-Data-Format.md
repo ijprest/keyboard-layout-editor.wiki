@@ -20,11 +20,11 @@ The available properties are:
   * This property is also applied to all subsequent keycaps.
 * t - Specifies the color of the text on the keycap, in "#rrggbb" format.
   * This property is also applied to all subsequent keycaps.
+* g - Specifies that the next key is 'ghosted'
+  * This property is also applied to all subsequent keycaps.
 
 Proposed properties:
 * p - _Profile_ & row of the keycap
   * This property is also applied to all subsequent keycaps.
 * s - _Style_ of the keycap; this is a reference to a prototype keycap
 * n - Specifies that the next key has a _nub_, _nipple_, or is a _deep dish_ key.
-* g - Specifies that the next key is 'ghosted'
-  * This property is also applied to all subsequent keycaps.
