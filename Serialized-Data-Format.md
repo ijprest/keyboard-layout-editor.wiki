@@ -8,5 +8,13 @@ The data itself is an array of _rows_ of keycaps:
 
 Each row is an array of keycaps:
 * Each row starts with coordinate _x = 0_.
-* A JSON string specifies the label(s) on the next keycap.
+* A JSON _string_ specifies the label(s) on the next keycap.
 * After each keycap, the current _x_ coordinate is incremented by the previous cap's width.
+* If a JSON _object_ is encountered, it specifies a set of properties for the next cap.
+
+The available properties are:
+* x, y - These specify _x_ and _y_ values to be _added_ to the current coordinates.  For example, specifying _x = 1_ will leave a 1.0x gap between the previous key and the next one.
+* w, h - These specify the _width_ and _height_ of the next key.
+* x2, y2, w2, h2 - These specify the _offset_ and _size_ of the second rectangle that is used to define oddly-shaped keys.
+* c - Specifies the color of the keycap, in "#rrggbb" format, e.g., "#ff0000" indicates red.
+* t - Specifies the color of the text on the keycap, in "#rrggbb" format.
