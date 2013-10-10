@@ -17,4 +17,6 @@ The available properties are:
 * w, h - These specify the _width_ and _height_ of the next key.
 * x2, y2, w2, h2 - These specify the _offset_ and _size_ of the second rectangle that is used to define oddly-shaped keys.
 * c - Specifies the color of the keycap, in "#rrggbb" format, e.g., "#ff0000" indicates red.
+** This property is also applied to all subsequent keycaps.
 * t - Specifies the color of the text on the keycap, in "#rrggbb" format.
+** This property is also applied to all subsequent keycaps.
