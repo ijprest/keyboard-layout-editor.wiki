@@ -26,6 +26,9 @@ The available properties are:
   * 1 - Center labels in the X direction
   * 2 - Center labels in the Y direction
   * 4 - Center the side-printed text
+  * This property is also applied to all subsequent keycaps.
+* f - Specifies the font height, on a scale of 1-5 (default 3)
+  * This property is also applied to all subsequent keycaps.
 
 Proposed properties:
 * p - _Profile_ & row of the keycap
