@@ -22,6 +22,10 @@ The available properties are:
   * This property is also applied to all subsequent keycaps.
 * g - Specifies that the next key is 'ghosted'
   * This property is also applied to all subsequent keycaps.
+* a - Specifies the text alignment.  This is a bit field of one or more of the following:
+  * 1 - Center labels in the X direction
+  * 2 - Center labels in the Y direction
+  * 4 - Center the side-printed text
 
 Proposed properties:
 * p - _Profile_ & row of the keycap
