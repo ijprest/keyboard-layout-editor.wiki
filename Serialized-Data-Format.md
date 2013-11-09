@@ -29,9 +29,11 @@ The available properties are:
   * This property is also applied to all subsequent keycaps.
 * f - Specifies the font height, on a scale of 1-5 (default 3)
   * This property is also applied to all subsequent keycaps.
-
-Proposed properties:
 * p - _Profile_ & row of the keycap
   * This property is also applied to all subsequent keycaps.
+  * Supported profiles: DCS, DSA, SA
+  * Supported profile "modifiers": SPACE, R1, R2, R3, R4, R5
+
+Proposed properties:
 * s - _Style_ of the keycap; this is a reference to a prototype keycap
 * n - Specifies that the next key has a _nub_, _nipple_, or is a _deep dish_ key.
