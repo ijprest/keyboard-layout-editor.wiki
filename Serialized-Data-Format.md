@@ -1,12 +1,11 @@
-The serialized data format used by the editor is a JSON array.
+This page describes the serialized data format used by keyboard-layout-editor.com.
 
+The data is a JSON array of keyboard "rows".  
 
 
 The data itself is an *array* of JSON objects:
 * Note that for readability the 'Raw Data' tab in the editor omits the leading and trailing square brackets.
 
-The first object in the array is (optionally) a JSON object describing the keyboard metadata.  Supported properties are: 
-* backcolor - background color for the keyboard editor area (default "#eeeeee")
 
 Subsequent objects in the array are *rows* of keycaps:
 * Each row is, itself, a JSON array, so it must be enclosed in square brackets.
@@ -41,6 +40,11 @@ The available properties are:
 Proposed properties:
 * s - _Style_ of the keycap; this is a reference to a prototype keycap
 * n - Specifies that the next key has a _nub_, _nipple_, or is a _deep dish_ key.
+
+Keyboard Metadata:
+------------------
+Optionally, the first entry in the top-level JSON array can be a JSON object describing the keyboard metadata.  Supported metadata properties are: 
+* "backcolor" (string) --- the background color for the keyboard editor area (default "#eeeeee")
 
 Note:
 -----
