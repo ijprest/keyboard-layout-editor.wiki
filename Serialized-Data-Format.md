@@ -1,14 +1,17 @@
 The serialized data format used by the editor is a "simplified" JSON derivitive:
 * The format is standard JSON, but to reduce the visual clutter and make it more readable, we relax the typical JSON rules by allowing key names to be specified without quotation marks.
 
-The data itself is an array of _rows_ of keycaps:
-* The first row starts with coordinate _y = 0_.
-* Each subsequent row increments the _y_ coordinate by 1.
+The data itself is an *array* of JSON objects:
 * Note that for readability the 'Raw Data' tab in the editor omits the leading and trailing square brackets.
 
-Each row is an array of keycaps:
-* Each row starts with coordinate _x = 0_.
-* A JSON _string_ specifies the label(s) on the next keycap.
+The first object in the array is (optionally) a JSON object describing the keyboard metadata.  Supported properties are: 
+* backcolor - background color for the keyboard editor area (default "#eeeeee")
+
+Subsequent objects in the array are *rows* of keycaps:
+* Each row is, itself, a JSON array, so it must be enclosed in square brackets.
+* The first row starts with coordinate _y = 0_ by default; each subsequent row increments the _y_ coordinate by 1.0.
+* Each row resets the coordinate _x = 0_.
+* A JSON _string_ in the row specifies the label(s) on the next keycap.
 * After each keycap, the current _x_ coordinate is incremented by the previous cap's width.
 * If a JSON _object_ is encountered, it specifies a set of properties for the next cap.
 
