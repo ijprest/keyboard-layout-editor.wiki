@@ -1,5 +1,6 @@
-The serialized data format used by the editor is a "simplified" JSON derivitive:
-* The format is standard JSON, but to reduce the visual clutter and make it more readable, we relax the typical JSON rules by allowing key names to be specified without quotation marks.
+The serialized data format used by the editor is a JSON array.
+
+
 
 The data itself is an *array* of JSON objects:
 * Note that for readability the 'Raw Data' tab in the editor omits the leading and trailing square brackets.
@@ -40,3 +41,9 @@ The available properties are:
 Proposed properties:
 * s - _Style_ of the keycap; this is a reference to a prototype keycap
 * n - Specifies that the next key has a _nub_, _nipple_, or is a _deep dish_ key.
+
+Note:
+-----
+While the data format is standard JSON, to reduce the visual clutter and make it more readable and easier to edit, the "raw data" tab in the editor relaxes the normal rules by allowing key names to be specified without quotation marks.  It also removes the opening and closing square brackets around the entire array.
+
+If you 'upload' or 'download' the layout as a JSON file, it will adhere to the strict JSON grammar.
