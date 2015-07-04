@@ -28,9 +28,16 @@ When processing keys within a row, the _current position_ is updated after each 
 * Each row resets the coordinate _x = 0_.
 * After each keycap, the current _x_ coordinate is incremented by the previous cap's width.
 
-Keycap properties can be modified by inserting a JSON object into the row before the key(s) to which it applies.  Note that some of the properties apply only to the *next* keycap, while other properties apply to *all subsequent* keycaps.
+Keycap properties can be modified by inserting a JSON object into the row before the key(s) to which it applies, e.g.:
 
-The following properties apply only to the *next* keycap:
+    [ 
+      { "c" : "#ff0000" }, // set keycap color to red
+      "Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "[", "]", 
+      { "w" : 1.5 }, // set keycap width to 1.5u
+      "\\"
+    ]
+
+Note that some of the properties apply only to the *next* keycap, while other properties apply to *all subsequent* keycaps.  The following properties apply only to the *next* keycap:
 * "x", "y" (number)
   * These specify _x_ and _y_ values to be _added_ to the current coordinates.  
   * For example, specifying _x = 1_ will leave a 1.0x gap between the previous key and the next one.
