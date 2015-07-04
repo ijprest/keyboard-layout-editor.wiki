@@ -36,8 +36,10 @@ The following properties apply only to the *next* keycap:
   * For example, specifying _x = 1_ will leave a 1.0x gap between the previous key and the next one.
 * "w", "h" (number)
   * These specify the _width_ and _height_ of the next key.
-* "x2", "y2", "w2", "h2"
+* "x2", "y2", "w2", "h2" (number)
   * These specify the _offset_ and _size_ of the second rectangle that is used to define oddly-shaped keys.
+* "l" (number)
+  * Specifies that the next key is a "stepped" key (often used for "Caps Lock" keys).
 
 The following properties apply to *all subsequent* keycaps:
 * "c" (string)
@@ -51,8 +53,8 @@ The following properties apply to *all subsequent* keycaps:
     * 0x01 - Center labels in the X direction
     * 0x02 - Center labels in the Y direction
     * 0x04 - Center the side-printed text
-* "f" (number)
-  * Specifies the font height, on a scale of 1-5 (default 3)
+* "f", "f2" (number)
+  * Specifies the primary & secondary font heights, on a scale of 1-9 (default 3)
 * "p" (string)
   * Specifies the profile & row of the keycaps.
   * Supported profiles: DCS, DSA, SA
