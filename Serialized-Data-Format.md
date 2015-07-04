@@ -21,7 +21,9 @@ Keyboard Rows:
 --------------
 Each keyboard row in the serialized data is a JSON array of keycaps, each of which is a string:
 
-    [ "Q", "W", "E", "R", "T", "Y" /*etc*/ ]
+    [ "Q", "W", "E", "R", "T", "Y" /*etc*/ ],
+    [ "A", "S", "D", "F", "G", "H" /*etc*/ ],
+    // ...
 
 When processing keys within a row, the _current position_ is updated after each key:
 * The first row starts with coordinate _y = 0_ by default; each subsequent row increments the _y_ coordinate by 1.0.
