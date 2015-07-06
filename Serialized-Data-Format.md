@@ -49,6 +49,8 @@ Note that some of the properties apply only to the *next* keycap, while other pr
   * These specify the _offset_ and _size_ of the second rectangle that is used to define oddly-shaped keys.
 * "l" (number)
   * Specifies that the next key is a "stepped" key (often used for "Caps Lock" keys).
+* "n" (boolean)
+  * Specifies that the next key is a "homing" key (which usually renders as a little "nub").
 
 The following properties apply to *all subsequent* keycaps:
 * "c" (string)
@@ -72,8 +74,6 @@ The following properties apply to *all subsequent* keycaps:
 The following properties are not implemented, but are proposed for future use:
 * "s" (string)
   * Style of the keycap; this is a reference to a keycap prototype.
-* "n" (boolean)
-  * Specifies that the next key has a _nub_, _nipple_, or is a _deep dish_ key.
 
 Note:
 -----
