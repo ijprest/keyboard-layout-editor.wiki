@@ -4,12 +4,14 @@ Top-Level Structure:
 --------------------
 The serialized data is a JSON array of keyboard "rows", with an optional JSON object describing keyboard metadata.
 
-    [
-      { /*keyboard metadata; optional*/ },
-      [ /*row 1*/ ],
-      ...
-      [ /*row n*/ ]
-    ]
+```js
+[
+  { /*keyboard metadata; optional*/ },
+  [ /*row 1*/ ],
+  /*...*/
+  [ /*row n*/ ]
+]
+```
 
 Keyboard Metadata:
 ------------------
@@ -21,9 +23,11 @@ Keyboard Rows:
 --------------
 Each keyboard row in the serialized data is a JSON array of keycaps, each of which is a string:
 
-    [ "Q", "W", "E", "R", "T", "Y" /*etc*/ ], // row 1
-    [ "A", "S", "D", "F", "G", "H" /*etc*/ ], // row 2
-    // ...
+```js
+[ "Q", "W", "E", "R", "T", "Y" /*etc*/ ], // row 1
+[ "A", "S", "D", "F", "G", "H" /*etc*/ ], // row 2
+// ...
+```
 
 When processing keys within a row, the _current position_ is updated after each key:
 * The first row starts with coordinate _y = 0_ by default; each subsequent row increments the _y_ coordinate by 1.0.
@@ -32,12 +36,14 @@ When processing keys within a row, the _current position_ is updated after each 
 
 Keycap properties can be modified by inserting a JSON object into the row before the key(s) to which it applies, e.g.:
 
-    [ 
-      { "c" : "#ff0000" }, // set keycap color to red
-      "Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "[", "]", 
-      { "w" : 1.5 }, // set keycap width to 1.5u
-      "\\"
-    ]
+```js
+[ 
+  { "c" : "#ff0000" }, // set keycap color to red
+  "Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "[", "]", 
+  { "w" : 1.5 }, // set keycap width to 1.5u
+  "\\"
+]
+```
 
 Note that some of the properties apply only to the *next* keycap, while other properties apply to *all subsequent* keycaps.  The following properties apply only to the *next* keycap:
 * "x", "y" (number)
