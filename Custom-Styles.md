@@ -1,2 +1,2 @@
-Using Custom Styles in Keyboard-Layout-Editor
-=============================================
+Using Custom Styles
+===================
