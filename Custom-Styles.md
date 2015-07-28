@@ -17,7 +17,7 @@ To use a custom font in your layout, add a `@font-face` tag that points to the f
 ````
 
 Once the font is referenced, you could change all your keycaps to make use of it:
-````
+````css
 * { font-family: 'Fredoka One'; }
 ````
 
