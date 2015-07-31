@@ -15,10 +15,17 @@ To use a custom font in your layout, add a `@font-face` tag that points to the f
 }
 ````
 
-Once the font is referenced, you could change all your keycaps to make use of it:
+Note that `@import` rules are normally restricted (see below), but you are specifically allowed to import fonts from Google Fonts.  The following code is short-hand for the above `@font-face` declaration:
+````css
+@import url(http://fonts.googleapis.com/css?family=Fredoka+One);
+````
+
+Once the font is declared, you can change all your keycaps to reference it:
 ````css
 * { font-family: 'Fredoka One'; }
 ````
 
 Style Limitations
 -----------------
+In order to prevent certain forms of abuse, any CSS you enter into the custom-styles window is parsed and sanitized prior to being applied.  The parser is fairly lenient, but none of your styles will be applied if it encounters any errors---unlike a browser which would normally just discard the specific rules it couldn't understand.
+
