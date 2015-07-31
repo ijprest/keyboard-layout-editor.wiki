@@ -29,5 +29,13 @@ Style Limitations
 -----------------
 In order to prevent certain forms of abuse, any CSS you enter into the custom-styles window is parsed and sanitized prior to being applied.  
 
-The parser is fairly lenient, but none of your styles will be applied if it encounters any errors---unlike a browser which would normally just discard the specific rules it couldn't understand.  Fortunately, if there are any parsing errors, you will be alerted to the error in the _Custom Styles_ tab.
+The sanitization prevents the following CSS features from being used:
+* All _at-rules_ except:
+  * `@font-face`
+  * `@import` (Google Fonts only!)
+* CSS namespaces
+* All selectors are modified so that styles will only apply to the keycaps themselves.
 
+Note that the parser is fairly lenient, but *none* of your styles will be applied if it encounters *any* errors---unlike a browser which would normally just discard the specific rules it couldn't understand.  Fortunately, if there are any parsing errors, you will be alerted to the error in the _Custom Styles_ tab.
+
+If you find a CSS parsing error that prevents a legitimate use-case, please log it!
