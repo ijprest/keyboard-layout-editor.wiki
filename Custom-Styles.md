@@ -2,8 +2,8 @@ Using Custom Styles
 ===================
 You can now use custom styles to modify the appearance of keycaps in your keyboard layouts.  Custom styles are just a [CSS stylesheet](https://en.wikipedia.org/wiki/Cascading_Style_Sheets) that is applied to your layout.
 
-Fonts
------
+Loading & Using Fonts
+---------------------
 To use a custom font in your layout, add a `@font-face` tag that points to the font files.  E.g., to use the Fredoka One font from [Google Fonts](https://www.google.com/fonts), you would first reference the font in your Custom Styles:
 
 ````css
@@ -25,8 +25,43 @@ Once the font is declared, you can change all your keycaps to reference it:
 * { font-family: 'Fredoka One'; }
 ````
 
-Style Limitations
------------------
+Custom Glyphs
+-------------
+If you are going to create custom glyphs, it is recommended that you follow the same pattern used by [Font Awesome](http://fontawesome.io/).  A good example of this is the Commodore VIC-20 sample layout, which defines custom glyphs for the unique [Commodore PETSCII](https://en.wikipedia.org/wiki/PETSCII) glyphs:
+
+````css
+/* class to define general glyph-set properties */
+.petscii {
+  font-family: C64ProMono;
+  border: solid 1px;
+}
+/* class for each individual glyph; note the pattern of the class names */
+.petscii-circle-open:after { content: "\0ee57"; }
+.petscii-club:after { content: "\0ee58"; }
+.petscii-heart:after { content: "\0ee53"; }
+.petscii-spade:after { content: "\0ee41"; }
+.petscii-diamond:after { content: "\0ee5a"; }
+.petscii-cross:after { content: "\0ee5b"; }
+/* etc */
+````
+
+If you follow this pattern, any future "character picker" will be able to automatically detect your custom glyphs and allow you to pick them.
+
+However, in the meantime, you will need to manually add HTML code to your legend:
+````html
+<!-- Use the glyphs! -->
+<i class='petscii petscii-spade'></i>
+<i class='petscii petscii-diamond'></i>
+<!-- etc -->
+````
+
+Keycap Parts
+------------
+
+
+
+Styling Limitations
+-------------------
 In order to prevent certain forms of abuse, any CSS you enter into the custom-styles window is parsed and sanitized prior to being applied.  
 
 The sanitization prevents the following CSS features from being used:
