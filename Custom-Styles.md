@@ -69,9 +69,9 @@ If you are going to create custom glyphs using CSS, it is recommended that you f
 /* etc */
 ````
 
-If you follow this pattern, any future "character picker" will be able to automatically detect your custom glyphs and allow you to pick them.
+If you follow this pattern, any future "character picker" will be able to automatically detect your custom glyphs and allow you to pick them, and it is hope that they will be supported in SVG-export as well.
 
-However, in the meantime, you will need to manually add HTML code to your legend to access your glyphs:
+Until such time as there is a character picker, you will need to manually add HTML code to your legend to access your glyphs:
 ````html
 <!-- Use the glyphs! -->
 <i class='petscii petscii-spade'></i>
