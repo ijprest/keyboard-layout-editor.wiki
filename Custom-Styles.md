@@ -25,9 +25,18 @@ Once the font is declared, you can change all your keycaps to reference it:
 * { font-family: 'Fredoka One'; }
 ````
 
+Keycap Parts
+------------
+Keycaps are made up out of a bunch of DIVs, styled so that they resemble keycaps.  The exact makeup of each keycaps is subject to change!
+
+However, each keycap has up to twelve _key labels_ that will always have the following class names available for styling:
+* ```keylabel0``` --- Top-left key label
+* ```keylabel1``` --- Top-middle key label
+* ```keylabel2``` --- Top-right key label
+
 Custom Glyphs
 -------------
-If you are going to create custom glyphs, it is recommended that you follow the same pattern used by [Font Awesome](http://fontawesome.io/).  A good example of this is the Commodore VIC-20 sample layout, which defines custom glyphs for the unique [Commodore PETSCII](https://en.wikipedia.org/wiki/PETSCII) glyphs:
+If you are going to create custom glyphs using CSS, it is recommended that you follow the same pattern used by [Font Awesome](http://fontawesome.io/).  A good example of this is the Commodore VIC-20 sample layout, which defines custom glyphs for the unique [Commodore PETSCII](https://en.wikipedia.org/wiki/PETSCII) glyphs:
 
 ````css
 /* class to define general glyph-set properties */
@@ -47,18 +56,13 @@ If you are going to create custom glyphs, it is recommended that you follow the 
 
 If you follow this pattern, any future "character picker" will be able to automatically detect your custom glyphs and allow you to pick them.
 
-However, in the meantime, you will need to manually add HTML code to your legend:
+However, in the meantime, you will need to manually add HTML code to your legend to access your glyphs:
 ````html
 <!-- Use the glyphs! -->
 <i class='petscii petscii-spade'></i>
 <i class='petscii petscii-diamond'></i>
 <!-- etc -->
 ````
-
-Keycap Parts
-------------
-
-
 
 Styling Limitations
 -------------------
