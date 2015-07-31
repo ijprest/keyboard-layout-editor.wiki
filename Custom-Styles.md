@@ -51,7 +51,11 @@ One potential application is to change the font on a per-legend basis.  For exam
 
 Custom Glyphs
 -------------
-If you are going to create custom glyphs using CSS, it is recommended that you follow the same pattern used by [Font Awesome](http://fontawesome.io/).  A good example of this is the Commodore VIC-20 sample layout, which defines custom glyphs for the unique [Commodore PETSCII](https://en.wikipedia.org/wiki/PETSCII) glyphs:
+If you are going to create custom glyphs using CSS, it is recommended that you follow the same pattern used by [Font Awesome](http://fontawesome.io/).  
+
+By rigorously following this pattern, we can be sure that future enhancements to keyboard-layout-editor.com will support the glyphs.  E.g., a "character picker" is a planned enhancement, and it will be able to automatically detect your custom glyphs and allow you to pick them if you follow this format.  It is also hoped that _simple_ examples of custom glyphs might also be exported to SVG one day.
+
+A good example demonstrating the custom-glyph pattern is the Commodore VIC-20 sample layout, which defines custom glyphs for the unique [Commodore PETSCII](https://en.wikipedia.org/wiki/PETSCII) glyphs it needs:
 
 ````css
 /* class to define general glyph-set properties */
@@ -67,6 +71,15 @@ If you are going to create custom glyphs using CSS, it is recommended that you f
 .petscii-diamond:after { content: "\0ee5a"; }
 .petscii-cross:after { content: "\0ee5b"; }
 /* etc */
+````
+
+Until such time as there is a character picker, you will need to manually add HTML code to your legend to access your glyphs:
+
+````html
+<!-- Use the glyphs! -->
+<i class='petscii petscii-spade'></i>
+<i class='petscii petscii-diamond'></i>
+<!-- etc -->
 ````
 
 You needn't limit yourself to using glyphs from a font:  custom _image-based_ glyphs are also possible (though you will have to host the images yourself):
@@ -89,16 +102,6 @@ You needn't limit yourself to using glyphs from a font:  custom _image-based_ gl
 }
 ````
 
-If you follow this pattern, any future "character picker" will be able to automatically detect your custom glyphs and allow you to pick them, and it is hope that they will be supported in SVG-export as well.
-
-Until such time as there is a character picker, you will need to manually add HTML code to your legend to access your glyphs:
-````html
-<!-- Use the glyphs! -->
-<i class='petscii petscii-spade'></i>
-<i class='petscii petscii-diamond'></i>
-<!-- etc -->
-````
-
 Styling Limitations
 -------------------
 In order to prevent certain forms of abuse, any CSS you enter into the custom-styles window is parsed and sanitized prior to being applied.  
@@ -110,6 +113,6 @@ The sanitization prevents the following CSS features from being used:
 * CSS namespaces
 * All selectors are modified so that styles will only apply to the keycaps themselves.
 
-Note that the parser is fairly lenient, but *none* of your styles will be applied if it encounters *any* errors---unlike a browser which would normally just discard the specific rules it couldn't understand.  Fortunately, if there are any parsing errors, you will be alerted to the error in the _Custom Styles_ tab.
+The CSS parser itself is fairly lenient, but *none* of your styles will be applied if it encounters *any* errors---unlike a browser which would normally just discard the specific rules it couldn't understand.  Fortunately, if there are any parsing errors, you will be alerted to the error in the _Custom Styles_ tab.  (If you find a CSS parsing error that prevents a legitimate use-case, please log it!)
 
-If you find a CSS parsing error that prevents a legitimate use-case, please log it!
+Note also that while you can use the custom styles to achieve some advanced effects, it is unlikely that these will ever be supported in SVG export.
