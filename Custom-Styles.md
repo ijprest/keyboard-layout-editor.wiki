@@ -31,8 +31,17 @@ Keycaps are made up out of a bunch of DIVs, styled so that they resemble keycaps
 
 However, each keycap has up to twelve _key labels_ that will always have the following class names available for styling:
 * ```keylabel0``` --- Top-left key label
-* ```keylabel1``` --- Top-middle key label
+* ```keylabel1``` --- Top-center key label
 * ```keylabel2``` --- Top-right key label
+* ```keylabel3``` --- Middle-left key label
+* ```keylabel4``` --- Middle-center key label
+* ```keylabel5``` --- Middle-right key label
+* ```keylabel6``` --- Bottom-left key label
+* ```keylabel7``` --- Bottom-center key label
+* ```keylabel8``` --- Bottom-right key label
+* ```keylabel9``` --- Front-left key label
+* ```keylabel10``` --- Front-center key label
+* ```keylabel11``` --- Front-right key label
 
 Custom Glyphs
 -------------
@@ -41,7 +50,7 @@ If you are going to create custom glyphs using CSS, it is recommended that you f
 ````css
 /* class to define general glyph-set properties */
 .petscii {
-  font-family: C64ProMono;
+  font-family: 'C64ProMono';
   border: solid 1px;
 }
 /* class for each individual glyph; note the pattern of the class names */
