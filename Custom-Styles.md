@@ -27,7 +27,7 @@ Once the font is declared, you can change all your keycaps to reference it:
 
 Keycap Parts
 ------------
-Keycaps are made up out of a bunch of DIVs, styled so that they resemble keycaps.  The exact makeup of each keycaps is subject to change!
+Keycaps are made up out of a bunch of DIVs, styled so that they resemble keycaps.  The exact makeup of each keycap is subject to change!
 
 However, each keycap has up to twelve _key labels_ that will always have the following class names available for styling:
 * ```keylabel0``` --- Top-left key label
@@ -42,6 +42,12 @@ However, each keycap has up to twelve _key labels_ that will always have the fol
 * ```keylabel9``` --- Front-left key label
 * ```keylabel10``` --- Front-center key label
 * ```keylabel11``` --- Front-right key label
+
+One potential application is to change the font on a per-legend basis.  For example, to change only the *front* legends to use the 'Fredoka One' font from the above samples, you could write something like this:
+
+````css
+.keylabel9, .keylabel10, .keylabel11 { font-family: 'Fredoka One'; }
+````
 
 Custom Glyphs
 -------------
