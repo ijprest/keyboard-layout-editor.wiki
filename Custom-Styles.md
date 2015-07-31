@@ -69,6 +69,26 @@ If you are going to create custom glyphs using CSS, it is recommended that you f
 /* etc */
 ````
 
+You needn't limit yourself to using glyphs from a font:  custom _image-based_ glyphs are also possible (though you will have to host the images yourself):
+````css
+.custom {}
+.custom-glyph-1:after { 
+  /* Set the background for this glyph to your image */
+  background-image: url('...'); 
+  background-repeat: no-repeat;
+  background-position: center;
+
+  /* Content is required for it to appear; this is a non-breaking-space */
+  content:'\00a0'; 
+  display:inline-block; 
+
+  /* Sizing in EMs allows the glyph to scale with the font-size */
+  width: 1em; 
+  height: 1em; 
+  background-size: 1em; 
+}
+````
+
 If you follow this pattern, any future "character picker" will be able to automatically detect your custom glyphs and allow you to pick them, and it is hope that they will be supported in SVG-export as well.
 
 Until such time as there is a character picker, you will need to manually add HTML code to your legend to access your glyphs:
