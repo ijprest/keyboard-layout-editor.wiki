@@ -29,6 +29,24 @@ Each keyboard row in the serialized data is a JSON array of keycaps, each of whi
 // ...
 ```
 
+If a keycap has multiple legends, each legend is separated by a newline character `\n`. The order of legend positions is as follows:
+```
+"top left\n
+ bottom left\n
+ top right\n
+ bottom right\\n
+ front left\n
+ front right\n
+ center left\n
+ center right\n
+ top center\n
+ center\n
+ bottom center\n
+ front center"
+```
+
+The string of the keycap is cut off at the last non-empty legend. For example, a keycap that is labeled 'Q' at the top left and '1' at the top right is encoded by the string `"Q\n\n1"`.
+
 When processing keys within a row, the _current position_ is updated after each key:
 * The first row starts with coordinate _y = 0_ by default; each subsequent row increments the _y_ coordinate by 1.0.
 * Each row resets the coordinate _x = 0_.
