@@ -34,7 +34,7 @@ If a keycap has multiple legends, each legend is separated by a newline characte
 "top left\n
  bottom left\n
  top right\n
- bottom right\\n
+ bottom right\n
  front left\n
  front right\n
  center left\n
