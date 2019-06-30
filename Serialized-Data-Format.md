@@ -77,7 +77,7 @@ Note that some of the properties apply only to the *next* keycap, while other pr
   * These specify the _width_ and _height_ of the next key.
 * "x2", "y2", "w2", "h2" (number)
   * These specify the _offset_ and _size_ of the second rectangle that is used to define oddly-shaped keys.
-* "l" (number)
+* "l" (boolean)
   * Specifies that the next key is a "stepped" key (often used for "Caps Lock" keys).
 * "n" (boolean)
   * Specifies that the next key is a "homing" key (which usually renders as a little "nub").
