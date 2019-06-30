@@ -16,8 +16,13 @@ The serialized data is a JSON array of keyboard "rows", with an optional JSON ob
 Keyboard Metadata:
 ------------------
 Optionally, the first entry in the top-level JSON array can be a JSON object describing the keyboard metadata.  Supported metadata properties are: 
-* "backcolor" (string)
-  * the background color for the keyboard editor area (default "#eeeeee")
+* `backcolor` (string)
+  * the background color for the keyboard editor area (default `#eeeeee`)
+* `background` (object; optional), `{ name: "name", style: "background-image: url(...)" }`
+  * Overrides `backcolor` if specified.
+  * The `name` identifies it from the list of backgrounds in the editor.
+  * The `style` is some custom CSS that will override the background color.
+  * It is theoretically possible to use a custom image, but the editor doesn't currently support this.
 
 Keyboard Rows:
 --------------
