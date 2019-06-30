@@ -27,7 +27,7 @@ Optionally, the first entry in the top-level JSON array can be a JSON object des
   * Appears in the editor, below the keyboard.
   * Identifies the keyboard among your saved layouts.
   * Used to generate a filename when downloading or rendering the keyboard.
-* `notes` (string); notes about the keyboard layout, in GitHub-flavored Markdown.
+* `notes` (string); notes about the keyboard layout, in [GitHub-flavored Markdown](https://github.github.com/gfm/).
 * `radii` (string); the radii of the keyboard corners, in [CSS `border-radius` format](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius), e.g., `20px`.
 
 Keyboard Rows:
