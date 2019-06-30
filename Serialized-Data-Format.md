@@ -35,7 +35,7 @@ If a keycap has multiple legends, each legend is separated by a newline characte
 ```
 [[https://github.com/ijprest/keyboard-layout-editor/blob/wiki/legend-layout.png]]
 
-(Note that if the alignment flag `a` is something other than zero, the legend positions will differ.)
+(Note that if the alignment flag `a` is something other than zero, the legend positions will differ.  Due to the evolution of the format over time, the default alignment is `4`.)
 
 The string of the keycap is cut off at the last non-empty legend. For example, a keycap that is labeled 'Q' at the top left and '1' at the top right is encoded by the string `"Q\n\n1"`.
 
