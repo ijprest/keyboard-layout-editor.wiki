@@ -16,13 +16,19 @@ The serialized data is a JSON array of keyboard "rows", with an optional JSON ob
 Keyboard Metadata:
 ------------------
 Optionally, the first entry in the top-level JSON array can be a JSON object describing the keyboard metadata.  Supported metadata properties are: 
-* `backcolor` (string)
-  * the background color for the keyboard editor area (default `#eeeeee`)
-* `background` (object; optional), `{ name: "name", style: "background-image: url(...)" }`
+* `author` (string); the name of the author
+* `backcolor` (string); the background color of the keyboard editor area (default `#eeeeee`)
+* `background` (object; optional); `{ name: "name", style: "background-image: url(...)" }`
   * Overrides `backcolor` if specified.
   * The `name` identifies it from the list of backgrounds in the editor.
   * The `style` is some custom CSS that will override the background color.
   * It is theoretically possible to use a custom image, but the editor doesn't currently support this.
+* `name` (string); the name of the keyboard layout
+  * Appears in the editor, below the keyboard.
+  * Identifies the keyboard among your saved layouts.
+  * Used to generate a filename when downloading or rendering the keyboard.
+* `notes` (string); notes about the keyboard layout, in GitHub-flavored Markdown.
+* `radii` (string); the radii of the keyboard corners, in [CSS `border-radius` format](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius), e.g., `20px`.
 
 Keyboard Rows:
 --------------
