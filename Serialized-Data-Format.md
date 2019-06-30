@@ -29,6 +29,7 @@ Optionally, the first entry in the top-level JSON array can be a JSON object des
   * Used to generate a filename when downloading or rendering the keyboard.
 * `notes` (string); notes about the keyboard layout, in [GitHub-flavored Markdown](https://github.github.com/gfm/).
 * `radii` (string); the radii of the keyboard corners, in [CSS `border-radius` format](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius), e.g., `20px`.
+* `switchBrand`, `switchMount`, `switchType` (string); the *default* brand/mount/type of switches on your keyboard
 
 Keyboard Rows:
 --------------
