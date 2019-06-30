@@ -81,6 +81,8 @@ Note that some of the properties apply only to the *next* keycap, while other pr
   * Specifies that the next key is a "stepped" key (often used for "Caps Lock" keys).
 * "n" (boolean)
   * Specifies that the next key is a "homing" key (which usually renders as a little "nub").
+* `d` (boolean)
+  * Specifies that the next key is a "decal" (does not render the keycap, only the legends).
 
 The following properties apply to *all subsequent* keycaps:
 * "c" (string)
