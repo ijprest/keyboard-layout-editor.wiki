@@ -70,16 +70,16 @@ Keycap properties can be modified by inserting a JSON object into the row before
 ```
 
 Note that some of the properties apply only to the *next* keycap, while other properties apply to *all subsequent* keycaps.  The following properties apply only to the *next* keycap:
-* "x", "y" (number)
+* `x`, `y` (number)
   * These specify _x_ and _y_ values to be _added_ to the current coordinates.  
   * For example, specifying _x = 1_ will leave a 1.0x gap between the previous key and the next one.
-* "w", "h" (number)
+* `w`, `h` (number)
   * These specify the _width_ and _height_ of the next key.
-* "x2", "y2", "w2", "h2" (number)
+* `x2`, `y2`, `w2`, `h2` (number)
   * These specify the _offset_ and _size_ of the second rectangle that is used to define oddly-shaped keys.
-* "l" (boolean)
+* `l` (boolean)
   * Specifies that the next key is a "stepped" key (often used for "Caps Lock" keys).
-* "n" (boolean)
+* `n` (boolean)
   * Specifies that the next key is a "homing" key (which usually renders as a little "nub").
 * `d` (boolean)
   * Specifies that the next key is a "decal" (does not render the keycap, only the legends).
