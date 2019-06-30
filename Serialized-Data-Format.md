@@ -85,26 +85,26 @@ Note that some of the properties apply only to the *next* keycap, while other pr
   * Specifies that the next key is a "decal" (does not render the keycap, only the legends).
 
 The following properties apply to *all subsequent* keycaps:
-* "c" (string)
+* `c` (string)
   * Specifies the color of the keycap, in "#rrggbb" format, e.g., "#ff0000" indicates red.
-* "t" (string)
+* `t` (string)
   * Specifies the color of the text on the keycap, in "#rrggbb" format.
-* "g" (boolean)
+* `g` (boolean)
   * Specifies that the following keys are 'ghosted'
-* "a" (number)
+* `a` (number)
   * Specifies the text alignment.  This is a bit field of one or more of the following:
     * 0x01 - Center labels in the X direction
     * 0x02 - Center labels in the Y direction
     * 0x04 - Center the side-printed text
-* "f", "f2" (number)
+* `f`, `f2` (number)
   * Specifies the primary & secondary font heights, on a scale of 1-9 (default 3)
-* "p" (string)
+* `p` (string)
   * Specifies the profile & row of the keycaps.
   * Supported profiles: DCS, DSA, SA
   * Supported profile "modifiers": SPACE, R1, R2, R3, R4, R5
 
 The following properties are not implemented, but are proposed for future use:
-* "s" (string)
+* `s` (string)
   * Style of the keycap; this is a reference to a keycap prototype.
 
 Note:
