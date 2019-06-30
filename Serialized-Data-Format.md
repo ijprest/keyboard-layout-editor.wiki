@@ -30,20 +30,12 @@ Each keyboard row in the serialized data is a JSON array of keycaps, each of whi
 ```
 
 If a keycap has multiple legends, each legend is separated by a newline character `\n`. The order of legend positions is as follows:
+```js
+[{a:0,w:1.5,h:1.5},"0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11"]
 ```
-"top left\n
- bottom left\n
- top right\n
- bottom right\n
- front left\n
- front right\n
- center left\n
- center right\n
- top center\n
- center\n
- bottom center\n
- front center"
-```
+[[https://github.com/ijprest/keyboard-layout-editor/blob/wiki/legend-layout.png]]
+
+(Note that if the alignment flag `a` is something other than zero, the legend positions will differ.)
 
 The string of the keycap is cut off at the last non-empty legend. For example, a keycap that is labeled 'Q' at the top left and '1' at the top right is encoded by the string `"Q\n\n1"`.
 
