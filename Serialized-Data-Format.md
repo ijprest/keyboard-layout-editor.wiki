@@ -109,4 +109,4 @@ Note:
 -----
 While the data format is standard JSON, to reduce the visual clutter and make it more readable and easier to edit, the "raw data" tab in the editor relaxes the normal rules by allowing key names to be specified without quotation marks.  It also removes the opening and closing square brackets around the entire array.
 
-If you 'upload' or 'download' the layout as a JSON file, it will adhere to the strict JSON grammar.
+If you 'upload' or 'download' the layout as a JSON file, or save it on GitHub, it will adhere to the strict JSON grammar.
