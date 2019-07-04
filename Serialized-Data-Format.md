@@ -1,5 +1,7 @@
 This page describes the serialized data format used by keyboard-layout-editor.com.
 
+If you're interested in reading KLE layouts, check out [kle-serial](https://github.com/ijprest/kle-serial), a permissively-licensed library specifically for this purpose!
+
 Top-Level Structure:
 --------------------
 The serialized data is a JSON array of keyboard "rows", with an optional JSON object describing keyboard metadata.
